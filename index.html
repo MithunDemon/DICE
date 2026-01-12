@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        *
+        {
+            padding:0px;
+            margin:0px;
+
+        }
+
+        body
+        {
+            background-color: blueviolet;
+        }
+
+        h2{
+            justify-content: center;
+            padding: 30px;
+            font-weight: bold;
+        }
+
+        .contionar
+        {
+            display: grid;
+            gap: 50px;
+            justify-content: center;
+            background-color: aqua;
+            
+            padding-bottom: 600px;
+
+        }
+
+        button
+        {
+            padding: 10px 30px 10px 30px;
+            width: 100px;
+            margin-left: 130px;
+            border-radius: 10px;
+            background-color: orangered;
+            border: none;
+            color: white;
+            font-weight: bold;
+
+                        
+            
+        }
+
+        h4
+        {
+            text-align: center;
+        }
+
+
+        .din
+        {
+            display: flex;
+            gap: 50px;
+        }
+
+
+
+        p{
+            text-align: center;
+            padding: 20px;
+            font-weight: bold;
+            font-style: italic;
+            font-family: Georgia, 'Times New Roman', Times, serif;
+            letter-spacing: 2px;
+            padding-top: 100px;
+        }
+
+        .dice img
+        {
+            display: float;
+            
+            width: 150px;
+            height: 150px;
+            border-radius: 10px;
+
+
+        }
+
+
+    </style>
+</head>
+<body>
+
+
+
+    <form>
+    <h2>DICE GAME</h2>
+
+    
+
+    <div class="contionar">
+        <div class="din">
+       
+        <div class="dice">
+            <p>playar 1</p>
+            <img src="./images/img6.png" alt="image">
+        </div>
+
+        <div class="dice">
+            <p>playar 2</p>
+            <img src="./images/img6.png" alt="image"><br>
+
+            
+        </div><br><br>
+         </div>
+        <button>PLAY</button>
+
+
+
+        <h4>@2026 Created by MITHUN S R</h4>
+
+        <h3 id="result"></h3>
+
+
+        
+    </div>
+    </form>
+
+    <script>
+        var num1 = Math.floor(Math.random()*6)+1;
+        var numing = "img" + num1 + ".png";
+        var numsrc = "images/" + numing;
+        var image = document.querySelectorAll("img")[0];
+        image.setAttribute("src",numsrc);
+
+         var num2 = Math.floor(Math.random()*6)+1;
+        var numing2 = "img" + num2 + ".png";
+        var numsrc2 = "images/" + numing2;
+        var image2 = document.querySelectorAll("img")[1];
+        image2.setAttribute("src",numsrc2);
+    
+
+            var  resulttext = "";
+
+
+            if(num1>num2)
+            {
+                resulttext = "player 1 wins!....";
+            }
+            else if(num2>num1)
+            {
+                resulttext = "player 2 wins!...";
+            }
+            else
+            {
+                resulttext = "draw";
+            }
+
+            document.getElementById("result").textContent = resulttext;
+        
+    </script>
+
+    
+    
+</body>
+</html>
